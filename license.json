@@ -14,8 +14,8 @@
     "SQRT": {
         "type": "month",
         "device_id": "",
-        "start": "2026-11-26T04:00:37+03:00",
-        "expires": "2026-12-26T04:00:37+03:00"
+        "start": "",
+        "expires": ""
     },
     "MONTH-1X7O-53AS-ZACI": {
         "type": "month",
